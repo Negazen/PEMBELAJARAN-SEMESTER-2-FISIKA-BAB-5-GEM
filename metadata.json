@@ -1,0 +1,6 @@
+{
+  "name": "Spektra Duel — Gelombang Elektromagnetik",
+  "description": "Permainan kartu fisika interaktif berbasis tim untuk pembelajaran klasikal BAB 5 Gelombang Elektromagnetik (Fisika SMA/MA Kelas XII).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
